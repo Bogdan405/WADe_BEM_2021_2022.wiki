@@ -1,0 +1,1 @@
+Anyone can use our site to search for inspiration in introducing new drinks in their daily life, or for a special event.
